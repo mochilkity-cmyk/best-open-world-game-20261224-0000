@@ -1,10 +1,10 @@
 # Lantern Terraces — Valley Courier
 
-![make.fun bounty](https://make.fun/badge/best-open-world-game-20261224-0000.svg)
-![rank](https://make.fun/badge/best-open-world-game-20261224-0000/mochilkity-cmyk/best-open-world-game-20261224-0000/rank.svg)
-![reward](https://make.fun/badge/best-open-world-game-20261224-0000/mochilkity-cmyk/best-open-world-game-20261224-0000/reward.svg)
+[![make.fun · best-open-world-game-20261224-0000](https://make.fun/badge/best-open-world-game-20261224-0000.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
+[![rank](https://make.fun/badge/best-open-world-game-20261224-0000/mochilkity-cmyk/best-open-world-game-20261224-0000/rank.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
+[![reward](https://make.fun/badge/best-open-world-game-20261224-0000/mochilkity-cmyk/best-open-world-game-20261224-0000/reward.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
 
-Bounty: https://make.fun/bounty/best-open-world-game-20261224-0000
+Bounty: [best-open-world-game-20261224-0000 on make.fun](https://make.fun/bounty/best-open-world-game-20261224-0000)
 
 A complete, original open-world courier game in plain JavaScript and canvas —
 no libraries, no assets, no network. Serve `game/` with any static server and
